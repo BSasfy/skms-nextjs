@@ -44,19 +44,19 @@ export default function GlasgowWestEndKelvinHallPage() {
               courses:
             </h3>
             <div className="space-y-4">
-              <div className="flex items-center justify-between">
-                <span className="font-medium">Class times:</span>
+              <p>
+                <span className="font-medium">Class times:</span>{" "}
                 <span className="text-gray-600">
                   Thursdays, 6-7 pm – all year round!
                 </span>
-              </div>
+              </p>
               <p className="text-gray-700">
                 Beginners are always welcome. These classes are the most
                 suitable for complete beginners! All ages and fitness levels are
                 welcome!
               </p>
               <p className="text-sm text-gray-600">
-                Ages 15-17 are welcome but should be accompanied by an adult.
+                Ages 13-17 are welcome but should be accompanied by an adult.
               </p>
             </div>
             <div className="mt-6 text-center">
@@ -119,7 +119,7 @@ export default function GlasgowWestEndKelvinHallPage() {
 
             <div className="flex flex-wrap justify-center gap-3">
               <Link
-                href={womensSelfDefenceClasses.ticketLink}
+                href={womensSelfDefenceClasses.adultTicketLink}
                 className="rounded-lg bg-red-600 px-6 py-3 text-lg font-semibold text-white transition-colors hover:bg-red-700"
               >
                 Women — {womensSelfDefenceClasses.price}

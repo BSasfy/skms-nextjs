@@ -25,6 +25,9 @@ export const BOOKING_LINKS = {
     "https://scottish-krav-maga-systems-ltd.sumupstore.com/product/teens-trial-class",
   teensMembership:
     "https://pay.gocardless.com/BRT01M6Y9TH7QS64SVVB58FT2GEKS",
+  /** SumUp product with adult/student choice on the page — use for single CTAs. */
+  womenCourse:
+    "https://scottish-krav-maga-systems-ltd.sumupstore.com/product/women-only-4-week-self-defence-course-january-2027",
   womenCourseAdult:
     "https://scottish-krav-maga-systems-ltd.sumupstore.com/product/women-only-4-week-self-defence-course-january-2027-full-price",
   womenCourseStudent:

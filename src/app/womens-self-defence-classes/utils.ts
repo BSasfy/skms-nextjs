@@ -12,7 +12,9 @@ export const womensSelfDefenceClasses = {
   numberOfClasses: 4,
   price: `£${PRICES.wo_course_adult}`,
   studentsPrice: `£${PRICES.wo_course_student}`,
-  ticketLink: BOOKING_LINKS.womenCourseAdult,
+  /** Generic SumUp link (chooser) — banner / single CTAs. */
+  ticketLink: BOOKING_LINKS.womenCourse,
+  adultTicketLink: BOOKING_LINKS.womenCourseAdult,
   studentTicketLink: BOOKING_LINKS.womenCourseStudent,
   location: "Glasgow Club Kelvinhall",
   googleLink: "https://maps.app.goo.gl/rExwC7cBVm6yZpb57",

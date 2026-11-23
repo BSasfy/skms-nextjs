@@ -120,7 +120,7 @@ export default function WomensSelfDefenceClassesPage() {
 
                   <div className="flex flex-wrap justify-center gap-3">
                     <Link
-                      href={womensSelfDefenceClasses.ticketLink}
+                      href={womensSelfDefenceClasses.adultTicketLink}
                       className="inline-block rounded-lg bg-[#1C67B1] px-6 py-3 font-bold text-gray-50 transition-colors duration-200 hover:bg-[#1C67B1]/80"
                     >
                       Book now — {womensSelfDefenceClasses.price}
@@ -251,7 +251,7 @@ export default function WomensSelfDefenceClassesPage() {
             </p>
             <div className="flex flex-wrap justify-center gap-3">
               <Link
-                href={womensSelfDefenceClasses.ticketLink}
+                href={womensSelfDefenceClasses.adultTicketLink}
                 className="inline-block rounded-lg bg-[#1C67B1] px-6 py-3 font-bold text-gray-50 transition-colors duration-200 hover:bg-[#1C67B1]/80"
               >
                 Book Now — {womensSelfDefenceClasses.price}

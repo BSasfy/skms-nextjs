@@ -129,8 +129,8 @@ export default function TimetablePage() {
             We welcome beginners to every venue, every class, all year round! If
             you’d like to book a trial class, click Book a Trial and send us a
             message! No experience required to join any of our classes! £
-            {PRICES.adult_trial}
-            online, £{PRICES.adult_trial + 5} at the class. Teens trial is £
+            {PRICES.adult_trial} online, £{PRICES.adult_trial + 5} at the
+            class. Teens trial is £
             {PRICES.teens_trial}.
           </div>{" "}
           If you’d like to sign up to the mailing list, send us a message at
